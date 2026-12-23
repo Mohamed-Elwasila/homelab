@@ -10,7 +10,7 @@ self-hosted dell ubuntu homelab using Docker Compose
 | Service | Port | URL |
 |---|---|---|
 | Nginx Proxy Manager | 80, 443 (proxy), 81 (admin) | http://SERVER_IP:81 |
-| Portainer | 9443 (https), 9000 (http) | https://SERVER_IP:9443 |
+| Portainer | 9443 (https) | https://SERVER_IP:9443 |
 | Uptime Kuma | 3001 | http://SERVER_IP:3001 |
 | Homepage | 3000 | http://SERVER_IP:3000 |
 | Jellyfin | 8096 | http://SERVER_IP:8096 |
